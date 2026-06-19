@@ -1,0 +1,13 @@
+<div class="form-holder">
+    <form [formGroup]="formData" (submit)="openRoom()">
+        <div class="input-holder">
+            <label for="email">Email</label>
+            <input type="email" formControlName="email" id="email">
+        </div>
+        <div class="input-holder">
+            <label for="roomId">Room Id</label>
+            <input type="text" formControlName="roomId" id="roomId">
+        </div>
+        <button type="submit">Enter Room</button>
+    </form>
+</div>
